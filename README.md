@@ -2,6 +2,10 @@
 
 Desenvolvedor de sistemas júnior na Z4 Auto Peças, em São Paulo. Faço sistemas que tiram trabalho repetido da equipe: do bipe no estoque à integração com o ERP, passando por automação e agentes de IA.
 
+**[Ver o portfólio](https://kauasilvadsantos.github.io/portfolio/)** · [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-santos-730109321/) · [Currículo em PDF](https://kauasilvadsantos.github.io/portfolio/curriculo.pdf)
+
+[![Abertura do portfólio, com o boneco no notebook](https://kauasilvadsantos.github.io/portfolio/docs/capa.png)](https://kauasilvadsantos.github.io/portfolio/)
+
 ### No dia a dia
 
 - **WMS:** separação, embalagem e conferência com bipe. Num teste com fila cheia, o tempo do bipe até a etiqueta caiu de 6,8 s para 1,2 s.
@@ -18,6 +22,7 @@ O código desses dois é da empresa. Posso mostrar funcionando numa conversa.
 | [Sincronizador Fiscal](https://github.com/kauasilvadsantos/sincronizador-fiscal-tiny) | leva NCM, CEST e medidas da planilha para o ERP |
 | [Monitor de Ordens de Compra](https://github.com/kauasilvadsantos/monitor-ordens-compra-tiny) | mostra qual fornecedor cobrar hoje |
 | [Agenda Z4](https://github.com/kauasilvadsantos/agenda-z4-windows) | tarefas em grupos, num programa de 3 MB que cabe no pen drive |
+| [Modelo de portfólio](https://github.com/kauasilvadsantos/portfolio-modelo) | o meu site, aberto para quem quiser usar de base |
 
 ### Com o que eu trabalho
 
@@ -27,4 +32,4 @@ O código desses dois é da empresa. Posso mostrar funcionando numa conversa.
 
 ### Contato
 
-[LinkedIn](https://www.linkedin.com/in/kau%C3%A3-santos-730109321) · kauasantoscontact@gmail.com
+[Portfólio](https://kauasilvadsantos.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/kau%C3%A3-santos-730109321/) · kauasantoscontact@gmail.com
